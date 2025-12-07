@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner</title>
+    <link rel="stylesheet" href="styles/bootstrap.min.css">
+    <link rel="stylesheet" href="styles/all.min.css">
+    <link rel="stylesheet" href="styles/index.css">
+</head>
+<body>
+    <!-- navbar -->
+      <nav id="mynav" class="navbar border-bottom navbar-expand-lg shadow-sm py-3">
+  <div class=" container ">
+    <div class="d-flex justify-content-center px-3">
+        <div class="d-flex align-items-center w-75">
+          <span class="nav-linier p-2 fs-5 rounded-circle bg-linear shadow-lg"
+            ><i class="fa-solid fa-utensils"></i></span>
+          <div class="d-flex flex-column">
+            <span class="ps-2 nav-linier-txt h4 fw-medium mb-1">What's For Dinner</span>
+            <span class="ps-2 nav-linier-txt fs-6 fw-lighter">Your daily meal inspiration</span>
+          </div>
+        </div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo01" aria-controls="navbarTogglerDemo01" aria-expanded="false" aria-label="Toggle navigation">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+    <div class="collapse  navbar-collapse" id="navbarTogglerDemo01">
+        <div class="nav-buttons col-4 d-flex justify-content-between  flex-column flex-lg-row ms-auto px-lg-3">
+            <button class="bg-transparent border-0  nav-link nav-hover border-0  "><i class="fa-solid fa-bookmark"></i> </button>
+            <button class="bg-transparent border-0 nav-link nav-hover border-0  "><i class="fa-solid fa-clock-rotate-left"></i> </button>
+            <button class="bg-transparent border-0 nav-link nav-hover border-0"><i class="fa-solid fa-gear"></i></button>
+           <div class="carousel-img border-3 border rounded-circle position-relative w-25">
+                        <img class="img-fluid rounded-circle" src="images/avatar-4.jpg" alt=""/>
+                      </div>
+          </div>
+    </div>
+    </div>
+  </div>
+</nav>
+<!-- main -->
+ <main class="bg-main " id="main">
+    <div class="container" id="menue">
+<div class="row flex-column flex-lg-row py-4 main-page gx-0 ">
+    <!-- left side -->
+<div class="col-lg-5 position-relative">
+    <div><img src="images/1.avif" class="object-fit-cover d-block w-100 image-main rounded-start-5 " alt=""></div>
+    <div class="imge-badge position-absolute d-flex align-items-center justify-content-center"><span class="badge rounded-pill text-bg-light">
+        <i class="fa-solid fa-star h5" style="color: #FFD43B;"></i>
+        <span class="h4">4.7</span> <span>(267 reviews)</span></span></div>
+        <div class="position-absolute bg-white row p-3 align-items-center rounded-3 image-footer">
+<div class="col-4 d-flex flex-column  text-center align-items-center">
+    <i class="fa-solid fa-clock mb-1 orange-f fs-4"></i>
+    <p class="fs-14  mb-0 ">Prep Time</p>
+    <p class="fs-12 mt-1 mb-0 text-black">15 min</p>
+</div>
+<div class="col-4 d-flex flex-column  text-center align-items-center">
+    <i class="fa-solid fa-fire-burner mb-1 text-danger fs-4"></i>
+    <p class="fs-14  mb-0 ">Cook Time</p>
+    <p class="fs-12 mt-1 mb-0 text-black">60 min</p>
+</div>
+<div class="col-4 d-flex flex-column  text-center align-items-center">
+    <i class="fa-solid fa-users mb-1 text-primary fs-4"></i>
+    <p class="fs-14  mb-0 ">Servings</p>
+    <p class="fs-12 mt-1 mb-0 text-black">4 people</p>
+</div>
+
+        </div>
+</div>
+<!-- right side -->
+<div class="col-lg-7 right-side bg-white  rounded-end-5 p-5 pb-0  position-relative">
+        <div>
+            <span class="badge rounded-pill  me-2 bg-green">Intermediate</span>
+            <span class="badge rounded-pill bg-blue">Mediterranean</span>
+        </div>
+        <div class="d-flex">
+            <div class="mt-2">
+                <h3 class="fs-1 fw-bolder">French Onion Soup</h3>
+                <p class="text-secondary">Rich beef broth with caramelized onions and melted cheese</p>
+            </div>
+            <div>
+                <button class="rounded-2 p-2 border-0 h-icon"><i class="fa-solid fa-bookmark"></i></button>
+                <button class="rounded-2 p-2 border-0 h-icon ms-2"><i class="fa-solid fa-share-nodes "></i></button>
+            </div>
+        </div>
+        <div class="row" >
+        <ul
+          class="nav nav-underline justify-content-center border-bottom border-1 py-2"
+          id="myTab"
+          role="tablist"
+        >
+          <li class="nav-item px-3 fs-14 fw-normal" role="presentation">
+            <button
+              class="nav-link active"
+              id="Frontend-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#Frontend-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="Frontend-tab-pane"
+              aria-selected="true"
+            >
+              <i class="fa-solid fa-list-check "></i>Ingredients
+            </button>
+          </li>
+          <li class="nav-item px-3 fs-14 fw-normal" role="presentation">
+            <button
+              class="nav-link"
+              id="Backend-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#Backend-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="Backend-tab-pane"
+              aria-selected="false"
+            >
+             <i class="fa-solid fa-book-open"></i>Instructions
+            </button>
+          </li>
+          <li class="nav-item px-3 fs-14 fw-normal" role="presentation">
+            <button
+              class="nav-link"
+              id="Mobile-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#Mobile-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="Mobile-tab-pane"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-chart-pie "></i>Nutrition
+            </button>
+          </li>
+          <li class="nav-item px-3 fs-14 fw-normal" role="presentation">
+            <button
+              class="nav-link"
+              id="Cloud-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#Cloud-tab-pane"
+              type="button"
+              role="tab"
+              aria-controls="Cloud-tab-pane"
+              aria-selected="false"
+            >
+              <i class="fa-solid fa-lightbulb "></i>Chef's Tips
+            </button>
+          </li>
+          
+        </ul>
+        <div class="tab-content" id="myTabContent">
+          <!-- ingrideients -->
+          <div class="tab-pane fade show active " id="Frontend-tab-pane" role="tabpanel" aria-labelledby="Frontend-tab" tabindex="0">
+            <ul class=" list-unstyled mt-3 text-white bg-l-orange py-3 rounded-4 ps-2">
+                <li class="d-flex mb-2">
+                    <div class="rounded-circle bg-orange p-2 d-flex align-items-center justify-content-center ">1</div>
+                    <span class="text-secondary ms-2">3 large eggplants, sliced</span>
+                </li>
+                <li class="d-flex mb-2">
+                    <div class="rounded-circle bg-orange p-2 d-flex align-items-center justify-content-center ">1</div>
+                    <span class="text-secondary ms-2">3 large eggplants, sliced</span>
+                </li>
+                <li class="d-flex mb-2">
+                    <div class="rounded-circle bg-orange p-2 d-flex align-items-center justify-content-center ">1</div>
+                    <span class="text-secondary ms-2">3 large eggplants, sliced</span>
+                </li>
+                <li class="d-flex mb-2">
+                    <div class="rounded-circle bg-orange p-2 d-flex align-items-center justify-content-center ">1</div>
+                    <span class="text-secondary ms-2">3 large eggplants, sliced</span>
+                </li>
+                <li class="d-flex mb-2">
+                    <div class="rounded-circle bg-orange p-2 d-flex align-items-center justify-content-center ">1</div>
+                    <span class="text-secondary ms-2">3 large eggplants, sliced</span>
+                </li>
+            
+                
+                
+            </ul>
+          </div>
+          <!-- instruction -->
+          <div
+            class="tab-pane fade"
+            id="Backend-tab-pane"
+            role="tabpanel"
+            aria-labelledby="Backend-tab"
+            tabindex="0"
+          >
+           <ul class=" list-unstyled mt-3 text-white  py-3 rounded-4 ps-2">
+                <li class="d-flex mb-2">
+                    <div class="rounded-2 bg-orange p-2 d-flex align-items-center justify-content-center ">1</div>
+                    <span class="text-secondary ms-2">Slice eggplants, salt them, and let sit for 30 minutes. Rinse and pat dry</span>
+                </li>
+                <li class="d-flex mb-2">
+                    <div class="rounded-2 bg-orange p-2 d-flex align-items-center justify-content-center ">2</div>
+                    <span class="text-secondary ms-2">Brush eggplant slices with olive oil, grill or bake until softened.</span>
+                </li>
+                <li class="d-flex mb-2">
+                    <div class="rounded-2 bg-orange p-2 d-flex align-items-center justify-content-center ">3</div>
+                    <span class="text-secondary ms-2">Cook ground lamb with onion and garlic. Add tomatoes, cinnamon, oregano. Simmer 20 minutes.</span>
+                </li>
+            
+                
+                
+            </ul>
+          </div>
+          <!-- nutrition -->
+          <div
+            class="tab-pane fade"
+            id="Mobile-tab-pane"
+            role="tabpanel"
+            aria-labelledby="Mobile-tab"
+            tabindex="0"
+          >
+<div class="row g-3 p-3">
+  <div class="col-6 ">
+    <div class="d-flex justify-content-between align-items-center bg-gray rounded-3 p-3">
+      <div class="d-flex align-items-center">
+      <div class="bg-orange-l rounded-2 p-2 me-2"><i class="fa-solid fa-fire"></i></div>
+      <span class="text-secondary">Calories</span>
+    </div>
+    <p class="my-auto">540 kcal</p>
+    </div>
+   <div>
+    
+   </div>
+  </div>
+  <div class="col-6 ">
+    <div class="d-flex justify-content-between align-items-center bg-gray rounded-3 p-3">
+      <div class="d-flex align-items-center">
+      <div class="bg-primary text-white rounded-2 p-2 me-2"><i class="fa-solid fa-dumbbell"></i></div>
+      <span class="text-secondary">Protein</span>
+    </div>
+    <p class="my-auto">32g</p>
+    </div>
+   <div>
+    
+   </div>
+  </div>
+  <div class="col-6 ">
+    <div class="d-flex justify-content-between align-items-center bg-gray rounded-3 p-3">
+      <div class="d-flex align-items-center">
+      <div class="bg-warning text-white rounded-2 p-2 me-2"><i class="fa-solid fa-wheat-awn"></i></div>
+      <span class="text-secondary">Carbohydrates</span>
+    </div>
+    <p class="my-auto">62g</p>
+    </div>
+   <div>
+    
+   </div>
+  </div>
+  <div class="col-6 ">
+    <div class="d-flex justify-content-between align-items-center bg-gray rounded-3 p-3">
+      <div class="d-flex align-items-center">
+      <div class="bg-danger text-white rounded-2 p-2 me-2"><i class="fa-solid fa-droplet"></i></div>
+      <span class="text-secondary">Fat</span>
+    </div>
+    <p class="my-auto">16g</p>
+    </div>
+   <div>
+    
+   </div>
+  </div>
+  <div class="col-6 ">
+    <div class="d-flex justify-content-between align-items-center bg-gray rounded-3 p-3">
+      <div class="d-flex align-items-center">
+      <div class="bg-success text-white rounded-2 p-2 me-2"><i class="fa-solid fa-seedling"></i></div>
+      <span class="text-secondary">Fiber</span>
+    </div>
+    <p class="my-auto">4g</p>
+    </div>
+   <div>
+    
+   </div>
+  </div>
+  <div class="col-6 ">
+    <div class="d-flex justify-content-between align-items-center bg-gray rounded-3 p-3">
+      <div class="d-flex align-items-center">
+      <div class="bg-danger text-white opacity-50 rounded-2 p-2 me-2"><i class="fa-solid fa-cube"></i></div>
+      <span class="text-secondary">Sodium</span>
+    </div>
+    <p class="my-auto">1120mg</p>
+    </div>
+   <div>
+    
+   </div>
+  </div>
+ 
+</div>
+          </div>
+          <!-- chef's tip -->
+          <div
+            class="tab-pane fade p-3"
+            id="Cloud-tab-pane"
+            role="tabpanel"
+            aria-labelledby="Cloud-tab"
+            tabindex="0"
+          >
+          <div class="border-start border-4 border-warning bg-orange-l d-flex align-items-center p-4 rounded-4 mb-3">
+           <i class="fa-solid fa-circle-check me-3"></i>
+           <p class="text-black my-auto">Don't oversoak noodles or they'll be mushy</p>
+          </div>
+          <div class="border-start border-4 border-warning bg-orange-l d-flex align-items-center p-4 rounded-4 mb-3">
+           <i class="fa-solid fa-circle-check me-3"></i>
+           <p class="text-black my-auto">Cook on high heat for authentic wok flavor</p>
+          </div>
+          <div class="border-start border-4 border-warning bg-orange-l d-flex align-items-center p-4 rounded-4 mb-3">
+           <i class="fa-solid fa-circle-check me-3"></i>
+           <p class="text-black my-auto">Balance sweet, sour, and salty flavors</p>
+          </div>
+          <div class="border-start border-4 border-warning bg-orange-l d-flex align-items-center p-4 rounded-4 mb-3">
+           <i class="fa-solid fa-circle-check me-3"></i>
+           <p class="text-black my-auto">Prepare all ingredients before starting to cook</p>
+          </div>
+          </div>
+          <!-- end -->
+        </div>
+      </div>
+   <div class="border-1 border-top p-3 position-absolute bottom-0 end-0 start-0">
+    <button onclick="switchproducts()" class="p-3 px-4 border-0 rounded-3 bg-linear transform-1"> <i class="fa-solid fa-rotate me-2"></i>Try Another Recipe</button>
+   </div>
+</div>
+</div>
+    </div>
+ </main>
+    <script src="js/index.js"></script>
+        <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

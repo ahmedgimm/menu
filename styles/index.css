@@ -1,0 +1,104 @@
+
+@font-face {
+    font-family: 'Inter';
+    src: url('../webfonts/Inter-Regular.woff2') format('woff2'),
+        url('../webfonts/Inter-Regular.woff') format('woff');
+
+}
+
+body{
+    font-family:'Inter' ;
+}
+
+.image-main{
+    height: 800px;
+}
+.nav-hover:hover{
+color: #F54A00;
+}
+.fs-14{
+    font-size: 14px;
+}
+.fs-12{
+    font-size: 12px;
+}
+.orange-f{
+    color: #F54A00;
+}
+.bg-orange{
+    width: 1.5rem;
+    height: 1.5rem;
+    background-color: #F54A00;
+}
+.bg-main{
+    height: 100vh;
+    background-color: #FFFBEA;
+}
+.bg-green{
+    background-color: #DBFCE7;
+    color: #008236;
+}
+.bg-blue{
+    background-color: #DBEAFE;
+    color: rgb(53, 53, 241);
+}
+
+.bg-linear{
+    color: white;
+    background-image: linear-gradient(to right,#FF5900,#FF5310,#FD3F2A);
+}
+.shadow-lg {
+    --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, #0000001a), 0 4px 6px -4px var(--tw-shadow-color, #0000001a);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+.shadow-sm {
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, #0000001a), 0 1px 2px -1px var(--tw-shadow-color, #0000001a);
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+}
+/* right side image */
+.imge-badge{
+    top: 1.5rem;
+    left: 2rem;
+}
+.image-footer{
+    bottom: 1rem;
+     left: 3rem;
+     right: 3rem;
+}
+.h-icon{
+    background-color: #FFEDD4;
+    color: #F54A00;
+    transition: all .2s ease-in-out;
+}
+.h-icon:hover{
+    background-color: #FFD7A8;
+
+}
+.bg-l-orange{
+    background-color: #FFF9EC;
+}
+/* nutrition card */
+.bg-gray{
+    background-color: #F9FAFB;
+}
+.bg-orange-l{
+    color:#F54A00 ;
+    background-color: #FFEDD4;
+}
+.transform-1{
+transition: all .2s;
+}
+.transform-1:hover{
+    transform: scale(1.1)
+}
+.bg-main .nav-link:focus, .nav-link:hover {
+    color: #F54A00;
+}
+.bg-main .nav-underline .nav-link.active, .nav-underline .show>.nav-link {
+    font-weight: 700;
+    color: #F54A00;
+    border-bottom-color: currentcolor;
+}
+.bg-main .nav-link {
+    color: #364153;
+}
